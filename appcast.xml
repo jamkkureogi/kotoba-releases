@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Kotoba Updates</title>
+    <link>https://github.com/jamkkureogi/kotoba-releases</link>
+    <description>Kotoba for macOS</description>
+    <language>ko</language>
+    <item>
+      <title>Kotoba 1.123</title>
+      <sparkle:version>131</sparkle:version>
+      <sparkle:shortVersionString>1.123</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
+      <pubDate>Fri, 27 Nov 2026 06:55:14 GMT</pubDate>
+      <description sparkle:format="plain-text">Kotoba 1.123 (빌드 131)</description>
+      <enclosure url="https://raw.githubusercontent.com/jamkkureogi/kotoba-releases/v1.123-131/Kotoba-1.123-131.zip" type="application/octet-stream" length="7090449" sparkle:edSignature="zJJf9M0tiG2py/3RmMOvvVuebatwlIGp9M2sK368ZU8Il887+betjdubMOnlXxEZAKoLkIS65OU+KzrBczx7AA==" />
+    </item>
+  </channel>
+</rss>
