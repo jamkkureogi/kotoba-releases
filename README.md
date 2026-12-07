@@ -1,6 +1,6 @@
 # 코토바
 
-[코토바 1.123 다운로드 (빌드 131)](https://raw.githubusercontent.com/jamkkureogi/kotoba-releases/v1.123-131/Kotoba-1.123-131.zip)
+[코토바 1.123 다운로드 (빌드 132)](https://raw.githubusercontent.com/jamkkureogi/kotoba-releases/v1.123-132/Kotoba-1.123-132.zip)
 
 Apple Silicon Mac과 macOS 13 이상에서 사용할 수 있는 일본어 학습 앱입니다.
 
